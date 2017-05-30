@@ -1,5 +1,6 @@
 1. visit play with a game id and no round
-2. 'get ready' state while loading the mutation, loading the gif image, and waiting for min-duration timer to finish
+2a. If `game.roundsCount` is 0 make new round
+2b. 'get ready' state while loading the mutation, loading the gif image, and waiting for min-duration timer to finish
 
 ```graphql
 mutation NewRound(gameId: ID!) {
